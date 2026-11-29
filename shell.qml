@@ -19,6 +19,7 @@ ShellRoot {
         id: notch
 
         pillHidden: settings.shown
+        onDeckRequested: deck.open = true
     }
 
     WallpaperPicker {

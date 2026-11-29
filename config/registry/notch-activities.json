@@ -1,0 +1,34 @@
+[
+  {
+    "id": "notch",
+    "groups": [
+      {
+        "title": "Activities",
+        "items": [
+          {
+            "key": "notch.holdMs",
+            "type": "slider",
+            "default": 400,
+            "min": 250,
+            "max": 800,
+            "step": 10,
+            "unit": " ms",
+            "title": "Press and hold time",
+            "bind": "ActivityManager.holdMs"
+          },
+          {
+            "key": "notch.maxBubbles",
+            "type": "slider",
+            "default": 2,
+            "min": 0,
+            "max": 2,
+            "step": 1,
+            "title": "Bubbles beside the pill",
+            "desc": "How many extra activities split off beside the pill",
+            "bind": "ActivityManager.maxBubbles"
+          }
+        ]
+      }
+    ]
+  }
+]
